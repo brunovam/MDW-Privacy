@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Política de Privacidade — MyMusicPDF</title>
+    <title>Política de Privacidade / Privacy Policy — Estantino</title>
     <style>
         :root {
             --primary: #1976D2;
@@ -111,87 +111,338 @@
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
             font-size: 13px;
         }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 12px 0;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid var(--border);
+            padding: 6px 8px;
+            text-align: left;
+            vertical-align: top;
+            color: var(--text-secondary);
+        }
+        th { color: var(--text); }
+        .table-wrap { overflow-x: auto; }
+        ol { padding-left: 22px; }
+        ol ol, ul ul, ol ul { margin-top: 4px; }
+        p.nav { font-size: 14px; margin-top: -8px; }
     </style>
 </head>
 <body>
     <div class="container">
-        <span class="badge">Privacidade • Partituras 100% Locais</span>
-        <h1>Política de Privacidade — MyMusicPDF</h1>
-        <p class="date">Última atualização: 20 de Novembro de 2026</p>
+        <span class="badge" id="portugues">Privacidade • Partituras 100% Locais</span>
+        <p class="nav"><a href="./terms.html">Termos de Uso</a> · <a href="#english">English</a></p>
+        <h1>Política de Privacidade — Estantino</h1>
 
-        <p>A privacidade dos músicos é um princípio fundamental do aplicativo <strong>MyMusicPDF</strong>, desenvolvido por <strong>Machado Digital Works</strong>. Esta política descreve de forma transparente como o aplicativo interage com as permissões do dispositivo, serviços de terceiros e dados locais.</p>
+        <p class="date"><strong>Versão 2.0, em vigor desde 12/12/2026</strong><br>(Versão anterior: 1.0, de 20/11/2026.)</p>
 
-        <h2>1. Resumo e Compromisso com a Privacidade</h2>
+        <h2>1. Quem somos (controlador dos dados)</h2>
+
+        <p>O aplicativo <strong>Estantino (antigo MyMusicPDF)</strong> (pacote Android <code>com.mymusicpdf.app</code>) é oferecido por:</p>
+
         <ul>
-            <li><strong>Zero Coleta de Partituras ou Arquivos Pessoais:</strong> Suas partituras em PDF, anotações vetoriais, notas de repertório em Markdown e pacotes de repertório (<code>.mymusicpdf</code>) são processados exclusivamente de forma local no seu dispositivo e nunca são enviados para servidores nossos.</li>
-            <li><strong>Áudio Volátil em Tempo Real:</strong> O microfone é utilizado estritamente pelo <em>Afinador Cromático</em> para cálculo matemático da frequência fundamental (algoritmo YIN). O áudio é processado na memória volátil (RAM) e descartado imediatamente — nenhum som é gravado, salvo em disco ou transmitido.</li>
-            <li><strong>Modelo Híbrido Transparente:</strong> O aplicativo pode ser utilizado gratuitamente com a exibição de banners de anúncios discretos fora da leitura de palco, ou 100% livre de anúncios mediante a contratação opcional da assinatura <strong>MyMusicPDF Pro</strong>.</li>
+        <li><strong>Controlador:</strong> Bruno Vinícius Ávila Machado (pessoa física), nome comercial <strong>Machado Digital Works</strong></li>
+        <li><strong>Contato de privacidade / Encarregado pelo tratamento de dados pessoais:</strong> Bruno Vinícius Ávila Machado — <strong><a href="mailto:machadodigitalworks@gmail.com">machadodigitalworks@gmail.com</a></strong></li>
         </ul>
 
-        <h2>2. Permissões Solicitadas e Finalidades</h2>
+        <p>Neste documento, "nós" é o controlador acima. "Você" é a pessoa que usa o aplicativo.</p>
+
+        <h2>2. Resumo em linguagem simples</h2>
+
         <ul>
-            <li><strong>Microfone (<code>RECORD_AUDIO</code> no Android / <code>NSMicrophoneUsageDescription</code> no iOS):</strong> Utilizado exclusivamente pelo Afinador Cromático em tempo real. Nenhuma gravação é armazenada ou enviada externamente.</li>
-            <li><strong>Armazenamento de Partituras PDF (Android: <code>READ_EXTERNAL_STORAGE</code> <code>maxSdkVersion="32"</code>, <code>WRITE_EXTERNAL_STORAGE</code> <code>maxSdkVersion="29"</code>, <code>MANAGE_EXTERNAL_STORAGE</code>; iOS: <code>NSDocumentsFolderUsageDescription</code>):</strong> Utilizados exclusivamente para indexar suas pastas de partituras PDF locais, abrir arquivos PDF externos, salvar anotações diretamente nos PDFs selecionados e importar/exportar repertórios (<code>.mymusicpdf</code>). Permissões de galeria de fotos e vídeos não são declaradas nem solicitadas.</li>
-            <li><strong>Transparência de Rastreamento no iOS (<code>NSUserTrackingUsageDescription</code> / ATT):</strong> Em builds gratuitos no iOS, o usuário pode permitir ou recusar o rastreamento de anúncios sem perder funcionalidades.</li>
-            <li><strong>Manter a Tela Ligada (<code>WAKE_LOCK</code>):</strong> Mantém a tela ativa durante apresentações ao vivo, ensaios e leitura de partituras.</li>
-            <li><strong>Rede e Faturamento (<code>INTERNET</code>, <code>com.android.vending.BILLING</code>):</strong> Utilizados para veiculação de anúncios na versão gratuita e processamento seguro da assinatura <strong>MyMusicPDF Pro</strong> via Google Play Store / Apple App Store.</li>
+        <li><strong>Sem conta e sem servidor próprio.</strong> O Estantino não pede cadastro, login nem e-mail e não tem banco de dados nosso com dados dos usuários.</li>
+        <li><strong>Suas partituras ficam no seu aparelho.</strong> PDFs, anotações, repertórios, notas e preferências são guardados localmente. Nós não os recebemos, <strong>exceto</strong> se você escolher enviá-los pelo recurso "Reportar falha" (seção 4.6).</li>
+        <li><strong>Microfone só para o afinador.</strong> O áudio é analisado na memória do aparelho e descartado; não é gravado nem enviado.</li>
+        <li><strong>Anúncios e assinatura usam serviços de terceiros</strong> (Google AdMob, Google Play, RevenueCat), que recebem alguns dados técnicos para funcionar (seção 4).</li>
+        <li><strong>Você pode pedir a exclusão</strong> dos dados que estiverem conosco (seção 6) e exercer seus direitos da LGPD (seção 5).</li>
         </ul>
 
-        <h2>3. Serviços de Terceiros e Coleta Técnica</h2>
-        <p>O MyMusicPDF não exige criação de conta de usuário nem mantém banco de dados remoto próprio. Para viabilizar a versão gratuita e o gerenciamento de assinaturas, o aplicativo utiliza apenas SDKs homologados:</p>
+        <h2>3. Para quem é o aplicativo (idade)</h2>
+
+        <p>O Estantino é destinado a pessoas com <strong>16 anos ou mais</strong>. Não direcionamos o aplicativo a crianças e não coletamos de propósito dados pessoais de crianças (pessoas com até 12 anos incompletos, segundo o Estatuto da Criança e do Adolescente). Se você é responsável legal e acredita que uma criança forneceu dados pessoais a nós, escreva para o contato da seção 1 e eliminaremos esses dados.<br>Adolescentes entre 16 e 17 anos devem usar o aplicativo com o conhecimento de seus responsáveis. A assinatura <strong>Pro</strong> só pode ser contratada por maiores de 18 anos ou com autorização do responsável legal.<br>Mais informações na seção 9.</p>
+
+        <h2>4. Quais dados tratamos, para quê e com quem compartilhamos</h2>
+
+        <h3>4.1 Dados que ficam apenas no seu aparelho</h3>
+
+        <p>Partituras em PDF, anotações vetoriais, notas de repertório em Markdown, repertórios, BPM por música, preferências e pacotes <code>.mymusicpdf</code> ficam em um banco SQLite no diretório privado do app. O backup automático do Android está desativado (<code>allowBackup="false"</code>). Nós <strong>não temos acesso</strong> a esses dados. Ao desinstalar o aplicativo, o Android remove os dados privados do app. Arquivos PDF que você mantém em pastas do aparelho (fora do espaço privado do app) <strong>continuam</strong> no aparelho, pois pertencem a você.</p>
+
+        <h3>4.2 Permissões e para que servem</h3>
+
+            <div class="table-wrap">
+            <table>
+            <tr><th>Permissão (Android)</th><th>Para que usamos</th></tr>
+            <tr><td><code>RECORD_AUDIO</code> (microfone)</td><td>Apenas o <strong>Afinador Cromático</strong>: o som é processado na memória (RAM) para calcular a frequência e descartado imediatamente. Não gravamos, não salvamos em disco e não enviamos.</td></tr>
+            <tr><td><code>MANAGE_EXTERNAL_STORAGE</code> ("Acesso a todos os arquivos"), <code>READ_EXTERNAL_STORAGE</code> (até Android 12) e <code>WRITE_EXTERNAL_STORAGE</code> (até Android 10)</td><td>Função central do app, de <strong>gerenciamento de documentos</strong>: localizar e indexar as pastas de partituras PDF do seu aparelho, abrir PDFs externos, <strong>salvar anotações diretamente nos PDFs que você escolher</strong> e importar/exportar repertórios. Não usamos para outras finalidades. Não pedimos acesso à galeria de fotos e vídeos.</td></tr>
+            <tr><td><code>INTERNET</code></td><td>Carregar anúncios (plano gratuito), validar a assinatura Pro, importar PDFs de pastas públicas do Google Drive que <strong>você</strong> indicar, receber atualizações do app pela Google Play e abrir o seu aplicativo de e-mail no recurso "Reportar falha" (o envio é feito pelo seu app de e-mail).</td></tr>
+            <tr><td><code>com.android.vending.BILLING</code></td><td>Assinatura Pro pela Google Play.</td></tr>
+            <tr><td><code>WAKE_LOCK</code></td><td>Manter a tela ligada durante leitura, ensaio e apresentação.</td></tr>
+            <tr><td>ID de publicidade (<code>com.google.android.gms.permission.AD_ID</code>)</td><td>Permissão normal, incluída pelo SDK de anúncios, que permite ao Google AdMob usar o ID de publicidade do Android. Você pode <strong>redefinir ou excluir</strong> o ID de publicidade nas configurações do Android (<strong>Configurações → Privacidade → Anúncios</strong>).</td></tr>
+            </table>
+            </div>
+
+        <h3>4.3 Anúncios (plano gratuito) — Google AdMob e UMP</h3>
+
         <ul>
-            <li><strong>Google AdMob &amp; Google UMP SDK (Google LLC):</strong> Exibe banners publicitários na versão gratuita após coletar preferências de consentimento de privacidade (LGPD/GDPR) via <strong>Google UMP</strong> antes da inicialização do SDK de anúncios (opções revisáveis a qualquer momento nas Configurações do app). O Google AdMob pode coletar identificadores técnicos do dispositivo (como o ID de Publicidade do Android / AAID ou IDFA mediante consentimento ATT), localização aproximada inferida pelo endereço IP, interações com anúncios e dados de diagnóstico/desempenho para veiculação, prevenção a fraudes e medição, conforme a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</li>
-            <li><strong>Google Play Billing, Apple App Store (StoreKit) &amp; RevenueCat:</strong> Utilizados para processar compras integradas, manter o histórico de compras e validar o direito de assinatura <strong>MyMusicPDF Pro</strong> (remoção de anúncios e recursos Pro). Nenhum dado de cartão de crédito é coletado ou armazenado pelo MyMusicPDF; transações financeiras são intermediadas exclusivamente pela Google Play Store / Apple App Store e gerenciadas de forma anônima (App User ID anônimo) pelo RevenueCat conforme a <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Política de Privacidade do RevenueCat</a>.</li>
+        <li><strong>O que é:</strong> o plano gratuito mostra banners do <strong>Google AdMob</strong> (Google LLC) fora da tela de leitura de palco. Usuários Pro não veem anúncios.</li>
+        <li><strong>Dados que o AdMob pode coletar e compartilhar automaticamente</strong>, segundo a documentação do Google: endereço IP (que pode indicar a localização geral), interações com o app e com os anúncios (abertura do app, toques, visualizações), informações de diagnóstico e desempenho (logs de falha, tempo de abertura, travamentos, uso de energia) e identificadores do dispositivo (ID de publicidade do Android e app set ID). Esses dados são usados para <strong>veicular anúncios, medir resultados, fazer análises e prevenir fraudes</strong>.</li>
+        <li><strong>Personalização:</strong> o Google pode usar o ID de publicidade do dispositivo e dados técnicos para <strong>personalizar e medir</strong> os anúncios. Nesse tratamento, o Google atua como <strong>controlador independente</strong>, conforme os <a href="https://business.safety.google/adscontrollerterms/" target="_blank" rel="noopener">Google Ads Controller-Controller Data Protection Terms</a> (seção 7).</li>
+        <li><strong>Consentimento (UMP):</strong> onde a lei exige consentimento, o app usa a plataforma de mensagens do Google (<strong>UMP</strong>, <em>User Messaging Platform</em>) para pedir o seu consentimento antes de iniciar o SDK de anúncios; o formulário aparece conforme a sua região. Quando esse consentimento for exigido, você pode rever sua escolha a qualquer momento em <strong>Configurações → seção "Assinatura e Anúncios" → "Opções de Privacidade de Anúncios"</strong>, quando esse botão estiver disponível. <strong>No Brasil, esse formulário normalmente não aparece, e os anúncios podem ser personalizados.</strong></li>
+        <li><strong>Como limitar a personalização:</strong> você pode <strong>redefinir ou excluir o ID de publicidade</strong> nas configurações do Android, em <strong>Configurações → Privacidade → Anúncios</strong> (instruções do Google: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a>). Os anúncios continuam aparecendo, mas podem ficar menos relevantes. Você também pode <strong>remover os anúncios assinando o Pro</strong>.</li>
+        <li><strong>Responsável por esses dados:</strong> o Google trata esses dados conforme seus próprios termos e políticas. Veja <strong>Como o Google usa informações de sites ou apps que usam nossos serviços</strong>: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a> e a <strong>Política de Privacidade do Google</strong>: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.</li>
+        <li><strong>Base legal (art. 7º da LGPD):</strong> o seu <strong>consentimento</strong>, quando solicitado pelo formulário UMP (art. 7º, I); quando o consentimento não é solicitado, o <strong>legítimo interesse</strong> na veiculação, personalização e medição dos anúncios e na prevenção de fraudes (art. 7º, IX, e art. 10), com respeito aos seus direitos. <em>(base a validar por advogado)</em></li>
         </ul>
 
-        <h2>4. Armazenamento Local Protegido e Exclusão de Dados</h2>
-        <p>Todas as preferências, repertórios, anotações em Markdown, histórico de BPM e anotações vetoriais ficam armazenados localmente no diretório privado do banco de dados SQLite no dispositivo (com backup automático em nuvem desativado no Android via <code>allowBackup="false"</code> e compartilhamento público de arquivos desativado no iOS). Ao desinstalar o MyMusicPDF, todos os dados locais armazenados pelo aplicativo são automaticamente excluídos pelo sistema operacional.</p>
+        <h3>4.4 Importação do Google Drive</h3>
 
-        <h2>5. Conformidade com LGPD, GDPR e Termos de Serviço</h2>
-        <p>O MyMusicPDF adota o princípio de privacidade desde a concepção (<em>Privacy by Design</em>), em conformidade com a Lei Geral de Proteção de Dados (LGPD — Brasil) e com o Regulamento Geral sobre a Proteção de Dados (GDPR — União Europeia). Consulte também nossos <a href="./terms.html">Termos de Serviço</a>.</p>
+        <ul>
+        <li>Se você usar o recurso de importar PDFs de uma pasta do Google Drive, o app acessa <strong>apenas pastas públicas</strong> ("qualquer pessoa com o link") que <strong>você informar</strong>, usando a API do Google Drive (v3) com uma chave de API do app. <strong>Não usamos login do Google, não pedimos acesso à sua conta e não lemos seus arquivos privados do Drive.</strong></li>
+        <li>Ao importar, o aplicativo faz requisições ao Google (que recebe, por exemplo, seu endereço IP e o identificador da pasta/arquivos solicitados) e baixa os PDFs para o seu aparelho. O Google trata esses dados conforme sua Política de Privacidade (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>) e os <strong>Termos de Serviço das APIs do Google</strong> (<a href="https://developers.google.com/terms" target="_blank" rel="noopener">https://developers.google.com/terms</a>).</li>
+        <li>Nós não recebemos cópia desses PDFs nem a lista de pastas que você importa.</li>
+        <li><strong>Direitos autorais:</strong> importe somente o que você tem direito de baixar e usar (veja os Termos de Uso).</li>
+        <li><strong>Base legal:</strong> execução da funcionalidade que você pediu (art. 7º, V, da LGPD).</li>
+        </ul>
 
-        <h2>6. Contato</h2>
-        <p>Em caso de dúvidas sobre esta Política de Privacidade ou sobre o aplicativo, entre em contato com <strong>Machado Digital Works</strong> pelo e-mail: <a href="mailto:machadodigitalworks@gmail.com">machadodigitalworks@gmail.com</a>.</p>
+        <h3>4.5 Assinatura Pro — Google Play Billing e RevenueCat</h3>
+
+        <ul>
+        <li>A assinatura (mensal ou anual) é cobrada e gerenciada pela <strong>Google Play</strong>. <strong>Nós não recebemos nem guardamos dados do seu cartão</strong> ou da sua forma de pagamento.</li>
+        <li>Para validar o seu direito ao plano Pro, usamos o <strong>RevenueCat, Inc.</strong> como operador (prestador de serviço) em nosso nome. O RevenueCat recebe um <strong>identificador anônimo de usuário (App User ID)</strong>, o token de compra da Google Play, dados de transação (produto, datas, valor, status de renovação/reembolso) e informações técnicas básicas (sistema operacional, versão do app, país e idioma). <strong>Não enviamos seu nome nem seu e-mail.</strong> Veja a política do RevenueCat: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">https://www.revenuecat.com/privacy</a>.</li>
+        <li><strong>Base legal:</strong> execução do contrato de assinatura (art. 7º, V, da LGPD).</li>
+        <li><strong>Cancelamento e gerenciamento:</strong> pelo <strong>Centro de Assinaturas do Google Play</strong> (link em Configurações do app), veja os Termos de Uso.</li>
+        </ul>
+
+        <h3>4.6 Recurso "Reportar falha" (opcional)</h3>
+
+        <ul>
+        <li>Você <strong>escolhe</strong> usar. O app só abre o seu <strong>aplicativo de e-mail</strong> com uma mensagem pronta para <strong><a href="mailto:machadodigitalworks@gmail.com">machadodigitalworks@gmail.com</a></strong> e <strong>você decide se envia</strong>.</li>
+        <li><strong>Conteúdo do e-mail:</strong> o e-mail é aberto <strong>com o arquivo PDF da partitura anexado</strong> e com informações técnicas no corpo da mensagem: nome do arquivo, origem da leitura da partitura, número de notas, compassos e páginas, e versão do app. Antes de enviar, você pode revisar a mensagem, apagar o PDF anexado ou cancelar o envio.</li>
+        <li><strong>Cuidado com direitos autorais e dados pessoais:</strong> envie o PDF apenas se ele for de sua autoria, estiver em domínio público ou se você tiver autorização para compartilhá-lo; evite anexar arquivos com dados pessoais de terceiros. O seu endereço de e-mail e o conteúdo do e-mail chegam a nós por meio do seu provedor de e-mail.</li>
+        <li><strong>Para que usamos:</strong> reproduzir e corrigir o problema relatado e responder a você. <strong>Não</strong> usamos para publicidade, <strong>não</strong> vendemos, <strong>não</strong> publicamos e <strong>não</strong> compartilhamos com terceiros, exceto o provedor de e-mail que hospeda nossa caixa de entrada (Google, Gmail).</li>
+        <li><strong>Quanto tempo guardamos:</strong> apagamos o PDF anexado e os dados técnicos em até <strong>90 dias</strong> depois de resolvido o problema (ou antes, se você pedir).</li>
+        <li><strong>Base legal:</strong> seu <strong>consentimento</strong> ao confirmar o envio (art. 7º, I, da LGPD), que você pode revogar a qualquer momento (seção 5).</li>
+        </ul>
+
+        <h3>4.7 Atualizações do app</h3>
+
+        <p>O app pode verificar e baixar atualizações pela <strong>Google Play</strong> (atualização dentro do app). A Google Play trata os dados necessários conforme a política da Google.</p>
+
+        <h3>4.8 O que NÃO fazemos</h3>
+
+        <p>Não temos conta de usuário, não pedimos nome, e-mail, telefone, localização precisa, contatos, fotos ou dados de pagamento. Não usamos ferramentas próprias de analytics nem de relatório de falhas remoto. <strong>Não vendemos dados pessoais.</strong></p>
+
+        <h2>5. Seus direitos (LGPD, art. 18)</h2>
+
+        <p>Você pode pedir, a qualquer momento e sem custo: confirmação de que tratamos seus dados; acesso; correção; anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a lei; portabilidade; eliminação dos dados tratados com base no seu consentimento; informação sobre com quem compartilhamos dados; informação sobre a possibilidade de não consentir e suas consequências; e <strong>revogação do consentimento</strong>. Você também pode <strong>peticionar à Autoridade Nacional de Proteção de Dados (ANPD)</strong>.<br><strong>Como pedir:</strong> escreva para <strong><a href="mailto:machadodigitalworks@gmail.com">machadodigitalworks@gmail.com</a></strong> com o assunto "Privacidade — Estantino". Responderemos em prazo razoável, em regra em até <strong>15 dias</strong>. Para sua segurança, podemos pedir informações para confirmar que o pedido é seu.<br><strong>Dados que não temos:</strong> como não temos contas, só conseguimos localizar dados que estejam conosco se você nos informar (a) o e-mail pelo qual enviou um "Reportar falha" ou (b) o seu <strong>ID anônimo do RevenueCat</strong>, disponível em <strong>Configurações → seção "Assinatura e Anúncios" → "ID do Usuário (Suporte / Acesso Testador)"</strong>.</p>
+
+        <h2 id="exclusao-de-dados">6. Retenção e exclusão de dados</h2>
+
+            <div class="table-wrap">
+            <table>
+            <tr><th>Dado</th><th>Onde está</th><th>Por quanto tempo</th><th>Como excluir</th></tr>
+            <tr><td>Dados do app (partituras, anotações, repertórios, preferências)</td><td>Só no seu aparelho</td><td>Até você apagar ou desinstalar o app</td><td>Apague os itens no app ou desinstale. Arquivos PDF fora da pasta privada do app são seus e permanecem.</td></tr>
+            <tr><td>E-mails de "Reportar falha" (e PDF anexado)</td><td>Nossa caixa de e-mail</td><td>Até <strong>90 dias</strong> após resolver o problema</td><td>Peça por e-mail (<a href="mailto:machadodigitalworks@gmail.com">machadodigitalworks@gmail.com</a>).</td></tr>
+            <tr><td>Assinatura e histórico de compras (ID anônimo, token de compra, transações)</td><td>RevenueCat e Google Play</td><td>Enquanto a assinatura estiver ativa e pelo tempo necessário para cumprir obrigações legais, contábeis e fiscais e prevenir fraudes, pelo prazo exigido pela legislação aplicável</td><td>Peça por e-mail informando seu ID anônimo; solicitaremos ao RevenueCat a exclusão, ressalvado o que a lei exigir que seja mantido.</td></tr>
+            <tr><td>Dados de anúncios (IP, ID de publicidade, interações, diagnósticos)</td><td>Google (AdMob)</td><td>Conforme a política do Google</td><td><strong>Redefina ou exclua o ID de publicidade</strong> nas configurações do Android e use as ferramentas do Google (<a href="https://myaccount.google.com/" target="_blank" rel="noopener">https://myaccount.google.com/</a>).</td></tr>
+            </table>
+            </div>
+
+        <p>Alguns dados podem ser mantidos para cumprir obrigação legal ou regulatória (art. 16, I, da LGPD), para exercício regular de direitos ou para prevenir fraudes. Se mantivermos, informaremos a razão.</p>
+
+        <h2>7. Transferência internacional de dados</h2>
+
+        <p>Google LLC (AdMob, Google Play e Google Drive API), RevenueCat, Inc. e o Google (Gmail), que hospeda nossa caixa de e-mail, podem tratar dados <strong>fora do Brasil</strong>, inclusive nos Estados Unidos. O RevenueCat informa que armazena os dados de seus clientes em centros de dados da Amazon Web Services (AWS) nos Estados Unidos.</p>
+
+        <p>Os papéis desses provedores, conforme seus termos de proteção de dados:</p>
+
+        <ul>
+        <li><strong>Google AdMob — controlador independente.</strong> Nos <a href="https://business.safety.google/adscontrollerterms/" target="_blank" rel="noopener">Google Ads Controller-Controller Data Protection Terms</a>, o Google e o desenvolvedor do app são <strong>controladores independentes</strong> dos dados pessoais tratados nos serviços abrangidos. A <a href="https://business.safety.google/adsservices/" target="_blank" rel="noopener">lista de serviços do Google</a> inclui o AdMob entre esses serviços, com exceção de recursos específicos do AdMob (Secure Signals e receita de anúncios por impressão no servidor), que são tratados como serviços de operador nos <a href="https://business.safety.google/adsprocessorterms/" target="_blank" rel="noopener">Google Ads Data Processing Terms</a>. Nos anúncios exibidos no app, portanto, o Google define por conta própria como trata os dados e responde por esse tratamento conforme suas políticas.</li>
+        <li><strong>RevenueCat — operador.</strong> No <a href="https://www.revenuecat.com/dpa" target="_blank" rel="noopener">Data Processing Addendum (DPA)</a> do RevenueCat (vigente desde novembro de 2026), nós somos o controlador e o RevenueCat é <strong>operador</strong> (processor), tratando os dados de assinatura apenas para prestar o serviço e conforme nossas instruções. O RevenueCat pode usar subprocessadores, listados em <a href="https://www.revenuecat.com/subprocessors" target="_blank" rel="noopener">https://www.revenuecat.com/subprocessors</a>, localizados principalmente nos Estados Unidos. Para transferências sujeitas à lei europeia, o DPA prevê as cláusulas contratuais-padrão da Comissão Europeia (SCCs).</li>
+        <li><strong>Google Play e Google Drive API:</strong> tratam os dados necessários às compras e à importação de pastas públicas conforme a Política de Privacidade do Google (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>).</li>
+        </ul>
+
+        <p>A LGPD permite a transferência internacional de dados pessoais nos casos do art. 33, entre eles quando o controlador oferece e comprova garantias de cumprimento dos princípios, dos direitos do titular e do regime de proteção de dados da lei, na forma de cláusulas-padrão contratuais (art. 33, II, "b"). A ANPD aprovou o conteúdo dessas cláusulas-padrão na Resolução CD/ANPD nº 19/2024, que também exige que o controlador disponibilize ao titular, se ele pedir, a íntegra das cláusulas usadas na transferência. Você pode fazer esse pedido pelo contato da seção 1.</p>
+
+        <h2>8. Segurança</h2>
+
+        <p>Usamos conexões criptografadas (HTTPS/TLS) para os serviços que o app acessa, mantemos os dados do app no armazenamento privado do aparelho, com backup automático desativado, e limitamos as permissões ao necessário. Nenhum sistema é 100% seguro. Se houver incidente de segurança que possa causar risco ou dano relevante, comunicaremos a ANPD e os titulares afetados, conforme a LGPD.</p>
+
+        <h2>9. Crianças e adolescentes</h2>
+
+        <ul>
+        <li>O app <strong>não é direcionado a crianças</strong> (veja a seção 3).</li>
+        <li>Não conhecemos a idade de quem usa o app (não há cadastro). Na versão gratuita, o app mostra anúncios do Google AdMob, que <strong>podem ser personalizados</strong>, inclusive no Brasil, conforme descrito na seção 4.3. Nós não criamos perfis de usuários com os dados que recebemos; o tratamento de dados para anúncios é feito pelo Google, como controlador independente.</li>
+        <li>Se você é responsável legal e quiser que apaguemos algum dado, use o contato da seção 1.</li>
+        </ul>
+
+        <h2>10. Alterações desta política</h2>
+
+        <p>Podemos atualizar esta política. Vamos indicar a nova versão e a data de vigência no início desta página e, se a mudança for relevante (por exemplo, nova finalidade, novo compartilhamento ou mudança do controlador), vamos avisar no app. A versão anterior (1.0, de 20/11/2026) é substituída por esta.</p>
+
+        <h2>11. Contato</h2>
+
+        <p><strong>Bruno Vinícius Ávila Machado — Machado Digital Works</strong><br>E-mail de privacidade e encarregado: <strong><a href="mailto:machadodigitalworks@gmail.com">machadodigitalworks@gmail.com</a></strong><br>Termos de Uso: <a href="https://brunovam.github.io/MDW-Privacy/MyMusicPDF/terms.html" target="_blank" rel="noopener">https://brunovam.github.io/MDW-Privacy/MyMusicPDF/terms.html</a></p>
 
         <hr class="lang-sep">
 
-        <span class="badge">Privacy • 100% Local Sheet Music</span>
-        <h1>Privacy Policy — MyMusicPDF</h1>
-        <p class="date">Last updated: November 20, 2026</p>
+        <span class="badge" id="english">Privacy • 100% Local Sheet Music</span>
+        <p class="nav"><a href="./terms.html">Terms of Use</a> · <a href="#portugues">Português</a></p>
+        <h1>Privacy Policy — Estantino</h1>
 
-        <p>User privacy is a core principle of <strong>MyMusicPDF</strong>, developed by <strong>Machado Digital Works</strong>. This policy transparently explains how the app uses device permissions, local storage, and third-party SDKs.</p>
+        <p class="date"><strong>Version 2.0, effective since December 12, 2026</strong><br>(Previous version: 1.0, November 20, 2026. The Portuguese version prevails in case of conflict.)</p>
 
-        <h2>1. Summary and Privacy Commitment</h2>
+        <h2>1. Who we are (data controller)</h2>
+
+        <p>The <strong>Estantino</strong> app (formerly MyMusicPDF; Android package <code>com.mymusicpdf.app</code>) is provided by:</p>
+
         <ul>
-            <li><strong>Zero Sheet Music or Personal File Collection:</strong> Your PDF scores, vector annotations, Markdown setlist notes, and shared setlist packages (<code>.mymusicpdf</code>) are processed strictly locally on your device and are never uploaded to our servers.</li>
-            <li><strong>Real-Time Volatile Audio Processing:</strong> The microphone is used strictly by the built-in <em>Chromatic Tuner</em> to detect musical pitch frequencies using the YIN algorithm in volatile memory (RAM). Audio is discarded immediately and is never recorded, saved to disk, or transmitted.</li>
-            <li><strong>Transparent Hybrid Model:</strong> You can use the app free of charge with non-intrusive banner ads shown outside the live performance reader, or go 100% ad-free by subscribing to <strong>MyMusicPDF Pro</strong>.</li>
+        <li><strong>Controller:</strong> Bruno Vinícius Ávila Machado (individual), doing business as <strong>Machado Digital Works</strong></li>
+        <li><strong>Privacy contact / Data Protection Officer (Encarregado):</strong> Bruno Vinícius Ávila Machado — <strong><a href="mailto:machadodigitalworks@gmail.com">machadodigitalworks@gmail.com</a></strong></li>
         </ul>
 
-        <h2>2. Permissions Used</h2>
+        <p>"We" means the controller above; "you" means the person using the app.</p>
+
+        <h2>2. Plain-language summary</h2>
+
         <ul>
-            <li><strong>Microphone (<code>RECORD_AUDIO</code> on Android / <code>NSMicrophoneUsageDescription</code> on iOS):</strong> Used solely by the Chromatic Tuner in real time. No sound is recorded or sent externally.</li>
-            <li><strong>PDF Sheet Music Access (Android: <code>READ_EXTERNAL_STORAGE</code> <code>maxSdkVersion="32"</code>, <code>WRITE_EXTERNAL_STORAGE</code> <code>maxSdkVersion="29"</code>, <code>MANAGE_EXTERNAL_STORAGE</code>; iOS: <code>NSDocumentsFolderUsageDescription</code>):</strong> Used strictly to scan and index your local PDF sheet music folders, open external PDFs, save annotations into your selected PDF files, and import/export setlists (<code>.mymusicpdf</code>). Gallery/photo permissions are not declared or requested.</li>
-            <li><strong>iOS Tracking Transparency (<code>NSUserTrackingUsageDescription</code> / ATT):</strong> On iOS free-tier builds, users may allow or decline advertising tracking without losing any app features.</li>
-            <li><strong>Keep Screen Awake (<code>WAKE_LOCK</code>):</strong> Prevents the screen from dimming or locking during live performances and rehearsals.</li>
-            <li><strong>Network &amp; Billing (<code>INTERNET</code>, <code>com.android.vending.BILLING</code>):</strong> Used to load ads in the free tier and securely process the optional <strong>MyMusicPDF Pro</strong> subscription via Google Play / Apple App Store.</li>
+        <li><strong>No account and no servers of our own.</strong> Estantino does not ask you to register, sign in, or give an e-mail address, and we do not operate a database of user data.</li>
+        <li><strong>Your sheet music stays on your device.</strong> PDFs, annotations, setlists, notes, and settings are stored locally. We do not receive them <strong>unless</strong> you choose to send them through "Report a problem" (section 4.6).</li>
+        <li><strong>Microphone only for the tuner.</strong> Audio is analyzed in device memory and discarded; it is not recorded or sent.</li>
+        <li><strong>Ads and subscriptions rely on third-party services</strong> (Google AdMob, Google Play, RevenueCat) that receive some technical data (section 4).</li>
+        <li><strong>You can ask us to delete</strong> the data we hold (section 6) and exercise your rights (section 5).</li>
         </ul>
 
-        <h2>3. Third-Party Services and Technical Data</h2>
-        <p>MyMusicPDF does not require user accounts and does not operate proprietary remote user databases. To support the free ad-supported tier and subscription validation, the app integrates:</p>
+        <h2>3. Who the app is for (age)</h2>
+
+        <p>Estantino is intended for people aged <strong>16 or older</strong>. It is not directed to children, and we do not knowingly collect personal data from children (under 13 for U.S. purposes; under 12 under Brazilian law). If you are a parent or guardian and believe a child gave us personal data, contact us (section 1) and we will delete it.<br>Users aged 16–17 should use the app with their guardians' awareness. The <strong>Pro</strong> subscription may only be purchased by adults (18+) or with a legal guardian's authorization.<br>See also section 9.</p>
+
+        <h2>4. What data we process, why, and who receives it</h2>
+
+        <h3>4.1 Data that stays on your device</h3>
+
+        <p>PDF scores, vector annotations, Markdown setlist notes, setlists, per-song BPM, settings, and <code>.mymusicpdf</code> packages are stored in a SQLite database in the app's private directory. Android auto-backup is disabled (<code>allowBackup="false"</code>). We <strong>cannot access</strong> this data. Uninstalling the app removes its private data. PDF files you keep in other folders on your device remain on your device.</p>
+
+        <h3>4.2 Permissions and what they are for</h3>
+
+            <div class="table-wrap">
+            <table>
+            <tr><th>Android permission</th><th>Purpose</th></tr>
+            <tr><td><code>RECORD_AUDIO</code> (microphone)</td><td><strong>Chromatic Tuner only</strong>: sound is processed in memory (RAM) to compute pitch and discarded immediately. Not recorded, saved to disk, or transmitted.</td></tr>
+            <tr><td><code>MANAGE_EXTERNAL_STORAGE</code> ("All files access"), <code>READ_EXTERNAL_STORAGE</code> (up to Android 12), <code>WRITE_EXTERNAL_STORAGE</code> (up to Android 10)</td><td>Core <strong>document-management</strong> function: find and index your PDF score folders, open external PDFs, <strong>save annotations directly into the PDFs you select</strong>, and import/export setlists. Not used for any other purpose. We do not request photo or video gallery access.</td></tr>
+            <tr><td><code>INTERNET</code></td><td>Load ads (free tier), validate the Pro subscription, import PDFs from public Google Drive folders <strong>you</strong> specify, receive app updates through Google Play, and open your e-mail app for "Report a problem" (sending is done by your e-mail app).</td></tr>
+            <tr><td><code>com.android.vending.BILLING</code></td><td>Pro subscription through Google Play.</td></tr>
+            <tr><td><code>WAKE_LOCK</code></td><td>Keep the screen on while reading, rehearsing, or performing.</td></tr>
+            <tr><td>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>)</td><td>Normal permission included by the ads SDK; lets Google AdMob use the Android advertising ID. You can <strong>reset or delete</strong> your advertising ID in Android settings (<strong>Settings → Privacy → Ads</strong>).</td></tr>
+            </table>
+            </div>
+
+        <h3>4.3 Ads (free tier) — Google AdMob and UMP</h3>
+
         <ul>
-            <li><strong>Google AdMob &amp; Google UMP SDK (Google LLC):</strong> Serves banner ads in the free version after collecting <strong>Google UMP</strong> privacy consent preferences under GDPR and LGPD before initializing the Ads SDK (preferences can be reviewed anytime in Settings). Google AdMob may collect technical device identifiers (such as the Android Advertising ID / AAID or ATT-consented IDFA), approximate IP-based location, ad interaction data, and diagnostic/performance logs for ad delivery, fraud prevention, and measurement under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
-            <li><strong>Google Play Billing, Apple App Store (StoreKit) &amp; RevenueCat:</strong> Used to securely process in-app purchases, track subscription purchase history, and verify the <strong>MyMusicPDF Pro</strong> entitlement. No payment card details are collected or stored by MyMusicPDF; transactions are processed solely by Google Play Store / Apple App Store, while RevenueCat manages anonymous entitlement status (anonymous App User ID) under <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat's Privacy Policy</a>.</li>
+        <li><strong>What it is:</strong> the free tier shows <strong>Google AdMob</strong> (Google LLC) banners outside the live-performance reader. Pro users do not see ads.</li>
+        <li><strong>Data AdMob may automatically collect and share</strong>, according to Google's documentation: IP address (which may indicate general location), interactions with the app and ads (app launches, taps, views), diagnostic and performance information (crash logs, launch time, hang rate, energy use), and device identifiers (Android advertising ID and app set ID), used to <strong>serve ads, measure performance, run analytics and prevent fraud</strong>.</li>
+        <li><strong>Personalization:</strong> Google may use the device's advertising ID and technical data to <strong>personalize and measure</strong> ads. For this processing, Google acts as an <strong>independent controller</strong> under the <a href="https://business.safety.google/adscontrollerterms/" target="_blank" rel="noopener">Google Ads Controller-Controller Data Protection Terms</a> (section 7).</li>
+        <li><strong>Consent (UMP):</strong> where the law requires consent, the app uses Google's <strong>User Messaging Platform (UMP)</strong> to ask for your consent before the ads SDK starts; the form appears depending on your region. Where that consent is required, you can review your choice any time in <strong>Settings → "Subscription &amp; Ads" section → "Ad Privacy Options"</strong>, when that button is available. <strong>In Brazil, this form normally does not appear, and ads may be personalized.</strong></li>
+        <li><strong>How to limit personalization:</strong> you can <strong>reset or delete your advertising ID</strong> in Android settings, at <strong>Settings → Privacy → Ads</strong> (Google's instructions: <a href="https://policies.google.com/technologies/ads?hl=en" target="_blank" rel="noopener">https://policies.google.com/technologies/ads?hl=en</a>). Ads will still appear, but they may be less relevant. You can also <strong>remove ads by subscribing to Pro</strong>.</li>
+        <li><strong>Responsibility:</strong> Google processes this data under its own terms and policies. See <strong>How Google uses information from sites or apps that use our services</strong>: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a> and <strong>Google Privacy Policy</strong>: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.</li>
+        <li><strong>Legal basis (LGPD art. 7):</strong> your <strong>consent</strong>, where requested through the UMP form (art. 7, I); where consent is not requested, <strong>legitimate interest</strong> in serving, personalizing, and measuring ads and in fraud prevention (art. 7, IX, and art. 10), respecting your rights. <em>(basis to be validated by counsel)</em></li>
         </ul>
 
-        <h2>4. Protected Local Storage and Data Deletion</h2>
-        <p>All app settings, setlists, Markdown notes, per-song BPM records, and vector annotations are stored locally inside the app's private SQLite database directory (with Android auto-backup disabled via <code>allowBackup="false"</code> and iOS public File Sharing disabled). Uninstalling MyMusicPDF automatically deletes all local app data via the operating system.</p>
+        <h3>4.4 Google Drive import</h3>
 
-        <h2>5. Terms of Service &amp; Contact</h2>
-        <p>Please also review our <a href="./terms.html">Terms of Service</a>. If you have any questions regarding this Privacy Policy, please contact <strong>Machado Digital Works</strong> at: <a href="mailto:machadodigitalworks@gmail.com">machadodigitalworks@gmail.com</a>.</p>
+        <ul>
+        <li>If you import PDFs from a Google Drive folder, the app accesses <strong>only public folders</strong> ("anyone with the link") that <strong>you provide</strong>, using the Google Drive API (v3) with the app's API key. <strong>We do not use Google Sign-In, do not ask for access to your Google account, and do not read your private Drive files.</strong></li>
+        <li>When importing, the app sends requests to Google (which receives, for example, your IP address and the identifiers of the requested folder/files) and downloads the PDFs to your device. Google processes this under its Privacy Policy (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>) and the <strong>Google APIs Terms of Service</strong> (<a href="https://developers.google.com/terms" target="_blank" rel="noopener">https://developers.google.com/terms</a>).</li>
+        <li>We do not receive copies of those PDFs or the list of folders you import.</li>
+        <li><strong>Copyright:</strong> only import what you are entitled to download and use (see Terms of Use).</li>
+        <li><strong>Legal basis:</strong> performing the feature you requested (LGPD art. 7, V).</li>
+        </ul>
+
+        <h3>4.5 Pro subscription — Google Play Billing and RevenueCat</h3>
+
+        <ul>
+        <li>The subscription (monthly or yearly) is charged and managed by <strong>Google Play</strong>. <strong>We do not receive or store your card or payment details.</strong></li>
+        <li>To validate your Pro entitlement, we use <strong>RevenueCat, Inc.</strong> as a processor (service provider) on our behalf. RevenueCat receives an <strong>anonymous App User ID</strong>, the Google Play purchase token, transaction data (product, dates, price, renewal/refund status), and basic technical information (operating system, app version, country, and language). <strong>We do not send your name or e-mail.</strong> See RevenueCat's policy: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">https://www.revenuecat.com/privacy</a>.</li>
+        <li><strong>Legal basis:</strong> performing the subscription contract (LGPD art. 7, V).</li>
+        <li><strong>Cancel and manage:</strong> through <strong>Google Play's Subscriptions Center</strong> (link in app Settings); see the Terms of Use.</li>
+        </ul>
+
+        <h3>4.6 "Report a problem" feature (optional)</h3>
+
+        <ul>
+        <li>You <strong>choose</strong> to use it. The app only opens your <strong>e-mail app</strong> with a pre-filled message to <strong><a href="mailto:machadodigitalworks@gmail.com">machadodigitalworks@gmail.com</a></strong>, and <strong>you decide whether to send it</strong>.</li>
+        <li><strong>Contents of the e-mail:</strong> the e-mail opens <strong>with the PDF score attached</strong> and with technical information in the message body: file name, source of the score reading, number of notes, measures and pages, and app version. Before sending, you can review the message, remove the attached PDF, or cancel.</li>
+        <li><strong>Copyright and personal data:</strong> send the PDF only if it is your own work, in the public domain, or you have permission to share it; avoid attaching files with third parties' personal data. Your e-mail address and the message content reach us through your e-mail provider.</li>
+        <li><strong>What we use it for:</strong> to reproduce and fix the reported issue and reply to you. We do <strong>not</strong> use it for advertising, <strong>do not</strong> sell, publish, or share it with third parties, except the e-mail provider hosting our inbox (Google, Gmail).</li>
+        <li><strong>Retention:</strong> we delete the attached PDF and technical data within <strong>90 days</strong> after the issue is resolved (or sooner on request).</li>
+        <li><strong>Legal basis:</strong> your <strong>consent</strong> when you confirm sending (LGPD art. 7, I), which you may withdraw at any time (section 5).</li>
+        </ul>
+
+        <h3>4.7 App updates</h3>
+
+        <p>The app may check for and download updates through <strong>Google Play</strong> (in-app updates). Google Play processes the necessary data under Google's policies.</p>
+
+        <h3>4.8 What we do NOT do</h3>
+
+        <p>We have no user accounts and do not ask for your name, e-mail, phone, precise location, contacts, photos, or payment data. We use no first-party analytics or remote crash reporting. <strong>We do not sell personal data.</strong></p>
+
+        <h2>5. Your rights (Brazil LGPD, art. 18; and similar laws where applicable)</h2>
+
+        <p>You may request, at any time and free of charge: confirmation that we process your data; access; correction; anonymization, blocking, or deletion of unnecessary, excessive, or unlawfully processed data; portability; deletion of data processed on the basis of consent; information about whom we share data with; information about the possibility of refusing consent and its consequences; and <strong>withdrawal of consent</strong>. You may also <strong>file a complaint with Brazil's National Data Protection Authority (ANPD)</strong>.<br><strong>How:</strong> write to <strong><a href="mailto:machadodigitalworks@gmail.com">machadodigitalworks@gmail.com</a></strong> with the subject "Privacy — Estantino". We will respond within a reasonable time, normally within <strong>15 days</strong>. We may ask for information to confirm the request is yours.<br><strong>Data we do not have:</strong> since there are no accounts, we can only locate data if you give us (a) the e-mail you used to send "Report a problem", or (b) your <strong>anonymous RevenueCat ID</strong>, available in <strong>Settings → "Subscription &amp; Ads" section → "User ID (Support / Tester Access)"</strong>.</p>
+
+        <h2 id="data-deletion">6. Retention and data deletion</h2>
+
+            <div class="table-wrap">
+            <table>
+            <tr><th>Data</th><th>Where</th><th>How long</th><th>How to delete</th></tr>
+            <tr><td>App data (scores, annotations, setlists, settings)</td><td>Your device only</td><td>Until you delete it or uninstall</td><td>Delete in the app or uninstall. PDFs outside the app's private folder are yours and remain.</td></tr>
+            <tr><td>"Report a problem" e-mails (and attached PDF)</td><td>Our mailbox</td><td>Up to <strong>90 days</strong> after resolution</td><td>Ask by e-mail (<a href="mailto:machadodigitalworks@gmail.com">machadodigitalworks@gmail.com</a>).</td></tr>
+            <tr><td>Subscription and purchase history (anonymous ID, purchase token, transactions)</td><td>RevenueCat and Google Play</td><td>While the subscription is active and as needed for legal, accounting, and tax obligations and to prevent fraud, for the period required by applicable law</td><td>Ask by e-mail with your anonymous ID; we will ask RevenueCat to delete, except what the law requires to be kept.</td></tr>
+            <tr><td>Ad data (IP, advertising ID, interactions, diagnostics)</td><td>Google (AdMob)</td><td>Per Google's policy</td><td><strong>Reset or delete your advertising ID</strong> in Android settings and use Google's tools (<a href="https://myaccount.google.com/" target="_blank" rel="noopener">https://myaccount.google.com/</a>).</td></tr>
+            </table>
+            </div>
+
+        <p>Some data may be kept to comply with a legal or regulatory obligation (LGPD art. 16, I), to exercise legal rights, or to prevent fraud. If we keep any, we will tell you why.</p>
+
+        <h2>7. International data transfers</h2>
+
+        <p>Google LLC (AdMob, Google Play, and Google Drive API), RevenueCat, Inc., and Google (Gmail), which hosts our e-mail inbox, may process data <strong>outside Brazil</strong>, including in the United States. RevenueCat states that it stores its customers' data in Amazon Web Services (AWS) data centers in the United States.</p>
+
+        <p>The roles of these providers, according to their data protection terms:</p>
+
+        <ul>
+        <li><strong>Google AdMob — independent controller.</strong> Under the <a href="https://business.safety.google/adscontrollerterms/" target="_blank" rel="noopener">Google Ads Controller-Controller Data Protection Terms</a>, Google and the app developer are <strong>independent controllers</strong> of the personal data processed in the covered services. <a href="https://business.safety.google/adsservices/" target="_blank" rel="noopener">Google's service list</a> includes AdMob among those services, except for specific AdMob features (Secure Signals and server-side impression-level ad revenue), which are treated as processor services under the <a href="https://business.safety.google/adsprocessorterms/" target="_blank" rel="noopener">Google Ads Data Processing Terms</a>. For the ads shown in the app, Google therefore decides on its own how it processes the data and is responsible for that processing under its policies.</li>
+        <li><strong>RevenueCat — processor.</strong> Under RevenueCat's <a href="https://www.revenuecat.com/dpa" target="_blank" rel="noopener">Data Processing Addendum (DPA)</a> (effective November 2026), we are the controller and RevenueCat is a <strong>processor</strong>, processing subscription data only to provide the service and according to our instructions. RevenueCat may use subprocessors, listed at <a href="https://www.revenuecat.com/subprocessors" target="_blank" rel="noopener">https://www.revenuecat.com/subprocessors</a>, located mainly in the United States. For transfers subject to European law, the DPA provides for the European Commission's Standard Contractual Clauses (SCCs).</li>
+        <li><strong>Google Play and Google Drive API:</strong> they process the data needed for purchases and for importing public folders under Google's Privacy Policy (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>).</li>
+        </ul>
+
+        <p>The LGPD allows international transfers of personal data in the cases listed in art. 33, including when the controller offers and demonstrates safeguards for compliance with the principles, data subject rights, and data protection regime of the law, in the form of standard contractual clauses (art. 33, II, "b"). The ANPD approved the content of these standard clauses in Resolution CD/ANPD No. 19/2024, which also requires the controller to make available to the data subject, upon request, the full text of the clauses used for the transfer. You can make this request through the contact in section 1.</p>
+
+        <h2>8. Security</h2>
+
+        <p>We use encrypted connections (HTTPS/TLS) for the services the app accesses, keep app data in the device's private storage with automatic backup disabled, and limit permissions to what is necessary. No system is 100% secure. If a security incident may cause relevant risk or harm, we will notify the ANPD and affected individuals as required by law.</p>
+
+        <h2>9. Children and teenagers</h2>
+
+        <ul>
+        <li>The app is <strong>not directed to children</strong> (see section 3).</li>
+        <li>We do not know the age of app users (there is no registration). In the free tier, the app shows Google AdMob ads, which <strong>may be personalized</strong>, including in Brazil, as described in section 4.3. We do not build user profiles from the data we receive; data processing for ads is carried out by Google as an independent controller.</li>
+        <li>If you are a legal guardian and want us to delete any data, use the contact in section 1.</li>
+        </ul>
+
+        <h2>10. Changes to this policy</h2>
+
+        <p>We may update this policy. We will show the new version and effective date at the top of this page and, if the change is material (e.g., new purpose, new sharing, or a change of controller), we will notify you in the app. This version replaces the previous one (1.0, November 20, 2026).</p>
+
+        <h2>11. Contact</h2>
+
+        <p><strong>Bruno Vinícius Ávila Machado — Machado Digital Works</strong><br>Privacy and DPO e-mail: <strong><a href="mailto:machadodigitalworks@gmail.com">machadodigitalworks@gmail.com</a></strong><br>Terms of Use: <a href="https://brunovam.github.io/MDW-Privacy/MyMusicPDF/terms.html" target="_blank" rel="noopener">https://brunovam.github.io/MDW-Privacy/MyMusicPDF/terms.html</a></p>
 
         <footer>
-            &copy; 2026 Machado Digital Works — MyMusicPDF. Todos os direitos reservados / All rights reserved. | <a href="./terms.html">Termos de Serviço / Terms of Service</a>
+            &copy; 2026 Machado Digital Works — Estantino. Todos os direitos reservados / All rights reserved. | <a href="./terms.html">Termos de Uso / Terms of Use</a>
         </footer>
     </div>
 </body>
